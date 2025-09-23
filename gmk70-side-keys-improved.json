@@ -1,0 +1,106 @@
+{
+  "title": "GMK70 Side Keys - Improved Functionality",
+  "rules": [
+    {
+      "description": "GMK70 Side Keys - Useful Functions (No Ctrl Bindings)",
+      "manipulators": [
+        {
+          "type": "basic",
+          "from": {
+            "key_code": "f13"
+          },
+          "to": [
+            {
+              "key_code": "tab",
+              "modifiers": ["command"]
+            }
+          ],
+          "conditions": [
+            {
+              "type": "device_if",
+              "identifiers": [
+                {
+                  "description": "ZUOYA GMK70 Keyboard",
+                  "vendor_id": 13357,
+                  "product_id": 58513
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "basic",
+          "from": {
+            "key_code": "f14"
+          },
+          "to": [
+            {
+              "key_code": "tab",
+              "modifiers": ["command", "shift"]
+            }
+          ],
+          "conditions": [
+            {
+              "type": "device_if",
+              "identifiers": [
+                {
+                  "description": "ZUOYA GMK70 Keyboard",
+                  "vendor_id": 13357,
+                  "product_id": 58513
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "basic",
+          "from": {
+            "key_code": "f15"
+          },
+          "to": [
+            {
+              "key_code": "spacebar",
+              "modifiers": ["control"]
+            }
+          ],
+          "conditions": [
+            {
+              "type": "device_if",
+              "identifiers": [
+                {
+                  "description": "ZUOYA GMK70 Keyboard",
+                  "vendor_id": 13357,
+                  "product_id": 58513
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "basic",
+          "from": {
+            "key_code": "f16"
+          },
+          "to": [
+            {
+              "key_code": "w",
+              "modifiers": ["command"]
+            }
+          ],
+          "conditions": [
+            {
+              "type": "device_if",
+              "identifiers": [
+                {
+                  "description": "ZUOYA GMK70 Keyboard",
+                  "vendor_id": 13357,
+                  "product_id": 58513
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

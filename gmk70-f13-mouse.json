@@ -1,0 +1,21 @@
+{
+  "title": "GMK70 F13 Mouse Functions",
+  "rules": [
+    {
+      "description": "F13 to Mouse Click",
+      "manipulators": [
+        {
+          "type": "basic",
+          "from": {
+            "key_code": "f13"
+          },
+          "to": [
+            {
+              "pointing_button": "button1"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

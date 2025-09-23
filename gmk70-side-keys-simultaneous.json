@@ -1,0 +1,118 @@
+{
+  "title": "GMK70 Side Keys - Simultaneous Key Detection",
+  "rules": [
+    {
+      "description": "GMK70 Side Keys - Detect PageUp+Letter Combinations",
+      "manipulators": [
+        {
+          "type": "basic",
+          "from": {
+            "simultaneous": [
+              {"key_code": "page_up"},
+              {"key_code": "z"}
+            ]
+          },
+          "to": [
+            {
+              "mouse_key": {
+                "vertical_wheel": 32
+              }
+            }
+          ],
+          "conditions": [
+            {
+              "type": "device_if",
+              "identifiers": [
+                {
+                  "description": "ZUOYA GMK70 Keyboard",
+                  "vendor_id": 13357,
+                  "product_id": 58513
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "basic",
+          "from": {
+            "simultaneous": [
+              {"key_code": "page_up"},
+              {"key_code": "x"}
+            ]
+          },
+          "to": [
+            {
+              "mouse_key": {
+                "vertical_wheel": -32
+              }
+            }
+          ],
+          "conditions": [
+            {
+              "type": "device_if",
+              "identifiers": [
+                {
+                  "description": "ZUOYA GMK70 Keyboard",
+                  "vendor_id": 13357,
+                  "product_id": 58513
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "basic",
+          "from": {
+            "simultaneous": [
+              {"key_code": "page_up"},
+              {"key_code": "c"}
+            ]
+          },
+          "to": [
+            {
+              "pointing_button": "button1"
+            }
+          ],
+          "conditions": [
+            {
+              "type": "device_if",
+              "identifiers": [
+                {
+                  "description": "ZUOYA GMK70 Keyboard",
+                  "vendor_id": 13357,
+                  "product_id": 58513
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "basic",
+          "from": {
+            "simultaneous": [
+              {"key_code": "page_up"},
+              {"key_code": "v"}
+            ]
+          },
+          "to": [
+            {
+              "pointing_button": "button2"
+            }
+          ],
+          "conditions": [
+            {
+              "type": "device_if",
+              "identifiers": [
+                {
+                  "description": "ZUOYA GMK70 Keyboard",
+                  "vendor_id": 13357,
+                  "product_id": 58513
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

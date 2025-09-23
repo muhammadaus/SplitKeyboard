@@ -1,0 +1,30 @@
+{
+  "title": "Simple Mouse Test",
+  "rules": [
+    {
+      "description": "Test Mouse Center (Right Ctrl + 5)",
+      "manipulators": [
+        {
+          "type": "basic",
+          "from": {
+            "key_code": "5",
+            "modifiers": {
+              "mandatory": ["left_control"]
+            }
+          },
+          "to": [
+            {
+              "software_function": {
+                "set_mouse_cursor_position": {
+                  "x": "50%",
+                  "y": "50%",
+                  "screen": 0
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

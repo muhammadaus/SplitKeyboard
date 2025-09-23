@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(open:*)",
+      "WebFetch(domain:karabiner-elements.pqrs.org)",
+      "WebSearch",
+      "Bash('/Library/Application Support/org.pqrs/Karabiner-Elements/bin/karabiner_cli' --reload-config)",
+      "Bash('/Library/Application Support/org.pqrs/Karabiner-Elements/bin/karabiner_cli' --help)",
+      "Bash(launchctl kickstart:*)",
+      "Read(//Users/muhammadaushijri/.config/karabiner/**)",
+      "Bash(./detect-side-keys.py)",
+      "Bash(chmod:*)",
+      "Bash(./fix-gmk70-sidkeys.sh:*)"
+    ],
+    "deny": [],
+    "ask": [],
+    "additionalDirectories": [
+      "/Users/muhammadaushijri/.config/karabiner/assets/complex_modifications"
+    ]
+  }
+}
