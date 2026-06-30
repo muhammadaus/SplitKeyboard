@@ -10,12 +10,24 @@
       "Read(//Users/muhammadaushijri/.config/karabiner/**)",
       "Bash(./detect-side-keys.py)",
       "Bash(chmod:*)",
-      "Bash(./fix-gmk70-sidkeys.sh:*)"
+      "Bash(./fix-gmk70-sidkeys.sh:*)",
+      "Bash(sudo:*)",
+      "Read(//Users/muhammadaushijri/.config/karabiner/**)",
+      "Bash(/Library/Application\\ Support/org.pqrs/Karabiner-Elements/bin/karabiner_cli:*)",
+      "Bash(/Library/Application\\ Support/org.pqrs/Karabiner-Elements/bin/karabiner_cli:*)",
+      "Bash(/Library/Application\\ Support/org.pqrs/Karabiner-Elements/bin/karabiner_cli:*)",
+      "Bash(/Library/Application\\ Support/org.pqrs/Karabiner-Elements/bin/karabiner_cli:*)",
+      "Bash(afplay:*)",
+      "Bash(/Library/Application\\ Support/org.pqrs/Karabiner-Elements/bin/karabiner_cli:*)",
+      "Bash(python3:*)",
+      "Read(//Users/muhammadaushijri/Library/Application Support/**)",
+      "Bash(brew search:*)"
     ],
     "deny": [],
     "ask": [],
     "additionalDirectories": [
-      "/Users/muhammadaushijri/.config/karabiner/assets/complex_modifications"
+      "/Users/muhammadaushijri/.config/karabiner/assets/complex_modifications",
+      "/Users/muhammadaushijri/Library/Application Support/xyz.waveapps.keyecho/sounds/gmk70_piano"
     ]
   }
 }
